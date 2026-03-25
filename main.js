@@ -52,7 +52,6 @@ const prompt = require("prompt-sync")();
 //         console.log("\nO preço da propriedade é de " + this.precoProduto + ", e o nome é " + this.nomeProduto);
 //     }
 // }
-// preco.precoPropriedade = 80;
 // preco.Resultado()
 ////////////////exercicio 4:  Adicione a propriedade nota no objeto aluno que possui apenas o nome.
 
@@ -60,19 +59,7 @@ const prompt = require("prompt-sync")();
 //     nomeAluno: "josé",
 //     notaAluno: 0,
 //     Resultado: function () {
-//         console.log("\no nome do aluno é  " + this.nomeAluno + ", e a nota é " + this.notaAluno);
-//     }
-// }
-// nota.precoPropriedade = 10;
-// nota.Resultado()
-
-////////////////exercicio 5:  Acesse as propriedades de um objeto usando notação ponto e colchetes.
-
-// const nota = {
-//     nomeAluno: "josé",
-//     notaAluno: 0,
-//     Resultado: function () {
-//         console.log("\nO preço da propriedade é de " + this.nomeAluno + ", e o nome é " + this.notaAluno);
+//         console.log("\n" + this.nomeAluno + ", a nota é " + this.notaAluno);
 //     }
 // }
 // console.log(nota["notaAluno"])
